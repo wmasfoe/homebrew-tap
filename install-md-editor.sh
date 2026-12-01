@@ -5,16 +5,16 @@ APP_NAME='Inkpoint'
 APP_BUNDLE='Inkpoint.app'
 APP_BIN_NAME='md-editor'
 APPIMAGE_FILE='Inkpoint.AppImage'
-VERSION='0.25.2'
+VERSION='0.25.3'
 
-DMG_URL='https://download.jiaqi.im/inkpoint/desktop/0.25.2/Inkpoint_0.25.2_aarch64.dmg'
-DMG_SHA256='af6db6a3c1a8d6a76a98e9ec09ab0eb3f455233ebb8d46fe7e0e9e4e90f2d185'
+DMG_URL='https://download.jiaqi.im/inkpoint/desktop/0.25.3/Inkpoint_0.25.3_aarch64.dmg'
+DMG_SHA256='b234911fa1a1727a1f1ba13eb58ef531cd90748a978176ad582957e4ca1685ca'
 
-LINUX_X64_URL='https://download.jiaqi.im/inkpoint/desktop/0.25.2/Inkpoint_0.25.2_amd64.AppImage'
-LINUX_X64_SHA256='3cfdadb69aae2680876eb046c1bbcf1c33a484c97ea7b803a1e0d19bb6b7feda'
+LINUX_X64_URL='https://download.jiaqi.im/inkpoint/desktop/0.25.3/Inkpoint_0.25.3_amd64.AppImage'
+LINUX_X64_SHA256='1a1d17bd9b16a11c68f54f1d7da9bb929da6e8b32184b50c13e026efcce20473'
 
-LINUX_ARM64_URL='https://download.jiaqi.im/inkpoint/desktop/0.25.2/Inkpoint_0.25.2_aarch64.AppImage'
-LINUX_ARM64_SHA256='dc2b340127f9ec0934ab633a2be87702f57592761d7df3eb232a29481decc47a'
+LINUX_ARM64_URL='https://download.jiaqi.im/inkpoint/desktop/0.25.3/Inkpoint_0.25.3_aarch64.AppImage'
+LINUX_ARM64_SHA256='204e22e501cc2651a03b8f847b290bf13c3ad3ce45d3b1d7eaee585542e4ce27'
 
 log() {
   printf '%s\n' "$*"
