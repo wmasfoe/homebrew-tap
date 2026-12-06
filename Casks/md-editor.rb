@@ -1,8 +1,8 @@
 cask "md-editor" do
-  version "0.27.0"
-  sha256 "00a851fa5c8cf35d9fe8943a63565e1f65fc61e05187aae2d98b90000f727529"
+  version "0.27.1"
+  sha256 "2dbc9fd895f4a1e9525c87e8d82e1f7866f87c29846c9a98249fa32d631451d0"
 
-  url "https://download.jiaqi.im/inkpoint/desktop/0.27.0/Inkpoint_0.27.0_aarch64.dmg"
+  url "https://download.jiaqi.im/inkpoint/desktop/0.27.1/Inkpoint_0.27.1_aarch64.dmg"
   name "Inkpoint"
   desc "Markdown and MDX-compatible desktop editor"
   homepage "https://github.com/wmasfoe/md-editor"
