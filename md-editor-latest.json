@@ -1,46 +1,46 @@
 {
-  "version": "0.28.1",
-  "notes": "## 0.28.1 - 2026-12-08 (#334, #336, #337, #339)\n\n- 新增文件树拖拽移动与原位大小写重命名，并在移动或重命名后自动扫描受影响的 Markdown 链接：弹出非阻塞审阅清单，支持单事务批量更新（带内容版本校验与回滚）并一步撤销。\n- 修复文档末尾引用块或列表下方真实空行上的按键失效、方向键误整块选中、切换源码与所见即所得后虚拟尾行失效，以及空引用行上中文输入法（IME）候选停滞的问题。\n- 修复桌面端侧栏顶栏左侧重复显示两个模式图标的问题，恢复为单图标在文件树与大纲间切换并使标题居中对齐。\n- 优化桌面端文件树层级缩进：补齐文件行折叠箭头占位、统一图标列对齐与 16px 层级步长，并在展开目录补齐 1px 淡色层级引导线。",
+  "version": "0.29.0",
+  "notes": "## 0.29.0 - 2026-12-09 (#350)\n\n- Paper & Ink 全新视觉体系：通顶无边框侧栏与单行 44px 顶栏、宣纸/炭焙两套出厂主题（WCAG 2.1 AA 对比度）、设置窗口与命令面板改为 Apple 分组内嵌卡片与克制磨砂浮层。正文支持字体与 13–22px 字号设置，霞鹜文楷等 WebFont 按需挂载；侧栏拖拽 140px 折叠预提示、发丝分隔线贯穿整高。修复 macOS 交通灯与顶栏错位、设置窗复用时闪旧主题、网页端字体栈非法值等问题。",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROGtjUXRMaTZzdHRsenlFR2trdU1OMnV2SE9kVk9RSytlOVR5VWlSSVQ1RDJPdVpwZVcwb3lVMHNtQTBIM2lRSjNTMVBFZU1BTXlad2VjUS94K1dhM3BNVmRmZlpWQXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzMwMTU1CWZpbGU6SW5rcG9pbnQuYXBwLnRhci5negpyQ3FTM0tWYXpBNXJsQzZOWGFCNVdqQzRXY0d3REk0OWhlQ1NOT1NHN1BZSmpQZ1hTczhhRGhTTjd0ZUczV1h1NG94VE1KOWRqK3RyeXdCaDVTVk1BZz09Cg==",
-      "url": "https://github.com/wmasfoe/homebrew-tap/releases/download/md-editor-v0.28.1/Inkpoint.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROGtjUXRMaTZzdHFCNHc2Q2tMdFJVLzVDT0ZjWVBNellEaEx0NUtGa01RMDJ5clE2WDV5bktWYzFKR1NmcVNTM3BpREpJR1pBK1JzSEtHZkwrTml1cDlYRXI4YTYrSVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ4MDI2CWZpbGU6SW5rcG9pbnQuYXBwLnRhci5negp4ZURFZk9zYlBmT0tIZDhFdHNiV25leFJKWS9aV0EvNi9jUW1hUXRoZnZaNGN5UDlTUTNIN21Oek9yWkVQdGVLZnNRbG9NcFJHZitPV0J4L2RaQllBQT09Cg==",
+      "url": "https://github.com/wmasfoe/homebrew-tap/releases/download/md-editor-v0.29.0/Inkpoint.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROGtjUXRMaTZzdHRsenlFR2trdU1OMnV2SE9kVk9RSytlOVR5VWlSSVQ1RDJPdVpwZVcwb3lVMHNtQTBIM2lRSjNTMVBFZU1BTXlad2VjUS94K1dhM3BNVmRmZlpWQXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzMwMTU1CWZpbGU6SW5rcG9pbnQuYXBwLnRhci5negpyQ3FTM0tWYXpBNXJsQzZOWGFCNVdqQzRXY0d3REk0OWhlQ1NOT1NHN1BZSmpQZ1hTczhhRGhTTjd0ZUczV1h1NG94VE1KOWRqK3RyeXdCaDVTVk1BZz09Cg==",
-      "url": "https://github.com/wmasfoe/homebrew-tap/releases/download/md-editor-v0.28.1/Inkpoint.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROGtjUXRMaTZzdHFCNHc2Q2tMdFJVLzVDT0ZjWVBNellEaEx0NUtGa01RMDJ5clE2WDV5bktWYzFKR1NmcVNTM3BpREpJR1pBK1JzSEtHZkwrTml1cDlYRXI4YTYrSVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ4MDI2CWZpbGU6SW5rcG9pbnQuYXBwLnRhci5negp4ZURFZk9zYlBmT0tIZDhFdHNiV25leFJKWS9aV0EvNi9jUW1hUXRoZnZaNGN5UDlTUTNIN21Oek9yWkVQdGVLZnNRbG9NcFJHZitPV0J4L2RaQllBQT09Cg==",
+      "url": "https://github.com/wmasfoe/homebrew-tap/releases/download/md-editor-v0.29.0/Inkpoint.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROGtjUXRMaTZzdHNLbDZOS0p5MGVqVVdTYWFtK0EzYUgyL3p5aWY3bkJFMk9tcVltcFVyN2phOFlyV1BEOS9rV0Q3Z2V5a2dJemtLdjluNzE5bndtWE5Cc0FJRVdtcXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzMwMDI2CWZpbGU6SW5rcG9pbnRfMC4yOC4xX3g2NC1zZXR1cC5leGUKaXhTTmE1OFpHSTlaUDVtSHNORVFqRWNmcGJCZGVWWDA4TExENDE0bytlY0NpRjBjWXpDVGNpOXFnNHkzQWZMeENCaEVCc04yRGRhU0lkend4V3dTQ2c9PQo=",
-      "url": "https://github.com/wmasfoe/homebrew-tap/releases/download/md-editor-v0.28.1/Inkpoint_0.28.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROGtjUXRMaTZzdG5pcHBxbTJzN2E2YXNRTzBJMFl1Rkc1bmk2OHNUY1cxQnJrZ01idmt0a09tVG8yeFhWRU5zSDdHcWkzSXdqN1R6T2FiSTNlRmpIYXNFQVJEWjNPaUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ4MTA3CWZpbGU6SW5rcG9pbnRfMC4yOS4wX3g2NC1zZXR1cC5leGUKNnNWaHdDbjExQUlrNTNXa2RFVzBSRTYzT045Um5BY08yMWpVL3ppMWdleWNaQzBnY2I2K1g4cDB3OFpLdlB4OEdBRWsvQ1BJbWdKa25IVExzUXZ2RGc9PQo=",
+      "url": "https://github.com/wmasfoe/homebrew-tap/releases/download/md-editor-v0.29.0/Inkpoint_0.29.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROGtjUXRMaTZzdHNLbDZOS0p5MGVqVVdTYWFtK0EzYUgyL3p5aWY3bkJFMk9tcVltcFVyN2phOFlyV1BEOS9rV0Q3Z2V5a2dJemtLdjluNzE5bndtWE5Cc0FJRVdtcXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzMwMDI2CWZpbGU6SW5rcG9pbnRfMC4yOC4xX3g2NC1zZXR1cC5leGUKaXhTTmE1OFpHSTlaUDVtSHNORVFqRWNmcGJCZGVWWDA4TExENDE0bytlY0NpRjBjWXpDVGNpOXFnNHkzQWZMeENCaEVCc04yRGRhU0lkend4V3dTQ2c9PQo=",
-      "url": "https://github.com/wmasfoe/homebrew-tap/releases/download/md-editor-v0.28.1/Inkpoint_0.28.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROGtjUXRMaTZzdG5pcHBxbTJzN2E2YXNRTzBJMFl1Rkc1bmk2OHNUY1cxQnJrZ01idmt0a09tVG8yeFhWRU5zSDdHcWkzSXdqN1R6T2FiSTNlRmpIYXNFQVJEWjNPaUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ4MTA3CWZpbGU6SW5rcG9pbnRfMC4yOS4wX3g2NC1zZXR1cC5leGUKNnNWaHdDbjExQUlrNTNXa2RFVzBSRTYzT045Um5BY08yMWpVL3ppMWdleWNaQzBnY2I2K1g4cDB3OFpLdlB4OEdBRWsvQ1BJbWdKa25IVExzUXZ2RGc9PQo=",
+      "url": "https://github.com/wmasfoe/homebrew-tap/releases/download/md-editor-v0.29.0/Inkpoint_0.29.0_x64-setup.exe"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROGtjUXRMaTZzdHFmbDZjVVd2eXRDMEhMc1dQbzJ5WURtNWdYZXdlSG9KcUFTUkJhNVAxamJlSE51bjAweDBaekQwMnUvci9wNE95KzJKU0hRNzByUWRwbjBoQnNCQ2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzI5ODk5CWZpbGU6SW5rcG9pbnRfMC4yOC4xX2FtZDY0LkFwcEltYWdlCjFPaU5VbzdQbWlkNGdYVnJsczdoQUdSNCtnZUs3Tk12TzcxU2hsS3Y4U25rQ3dRWnptMGVoRUc2YklJQ0Judm9mMjd2RjRWUXlKSm9CN0FZZG9KekNBPT0K",
-      "url": "https://github.com/wmasfoe/homebrew-tap/releases/download/md-editor-v0.28.1/Inkpoint_0.28.1_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROGtjUXRMaTZzdHUza1R3STJwTG8raVlWK0luY0tUZDZDMXMxc1gybE9jcit6cUJ2SlFBd1dLVkpMZzkzb0ZXWXpOWjhGY3lQa2xFMEw1b2F0TGZBOFA1djFoeUd4YndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ4OTE0CWZpbGU6SW5rcG9pbnRfMC4yOS4wX2FtZDY0LkFwcEltYWdlCkdRT0pndkltczl2RXk5VmdtT015SUZXbnNMR2dHbU9nWUlpekNjamNvQXlGZStBSVRXZTlMNnBjT0hRMGQvVWVzRnpiVmI2OFZBMnhpQ2E0Y0ZZdURnPT0K",
+      "url": "https://github.com/wmasfoe/homebrew-tap/releases/download/md-editor-v0.29.0/Inkpoint_0.29.0_amd64.AppImage"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROGtjUXRMaTZzdHFmbDZjVVd2eXRDMEhMc1dQbzJ5WURtNWdYZXdlSG9KcUFTUkJhNVAxamJlSE51bjAweDBaekQwMnUvci9wNE95KzJKU0hRNzByUWRwbjBoQnNCQ2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzI5ODk5CWZpbGU6SW5rcG9pbnRfMC4yOC4xX2FtZDY0LkFwcEltYWdlCjFPaU5VbzdQbWlkNGdYVnJsczdoQUdSNCtnZUs3Tk12TzcxU2hsS3Y4U25rQ3dRWnptMGVoRUc2YklJQ0Judm9mMjd2RjRWUXlKSm9CN0FZZG9KekNBPT0K",
-      "url": "https://github.com/wmasfoe/homebrew-tap/releases/download/md-editor-v0.28.1/Inkpoint_0.28.1_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROGtjUXRMaTZzdHUza1R3STJwTG8raVlWK0luY0tUZDZDMXMxc1gybE9jcit6cUJ2SlFBd1dLVkpMZzkzb0ZXWXpOWjhGY3lQa2xFMEw1b2F0TGZBOFA1djFoeUd4YndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ4OTE0CWZpbGU6SW5rcG9pbnRfMC4yOS4wX2FtZDY0LkFwcEltYWdlCkdRT0pndkltczl2RXk5VmdtT015SUZXbnNMR2dHbU9nWUlpekNjamNvQXlGZStBSVRXZTlMNnBjT0hRMGQvVWVzRnpiVmI2OFZBMnhpQ2E0Y0ZZdURnPT0K",
+      "url": "https://github.com/wmasfoe/homebrew-tap/releases/download/md-editor-v0.29.0/Inkpoint_0.29.0_amd64.AppImage"
     },
     "linux-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROGtjUXRMaTZzdHMzUVozMS8xZmMxcjdrd28yb29tbURxczhvcU50cW9xbEw3THNXcGNTS0RTV0dNdzRJdm5kTlgwNnNJRExOYUo0V1BLUGhRTTZ6dDBCM09XUVFLUXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzI5ODM5CWZpbGU6SW5rcG9pbnRfMC4yOC4xX2FhcmNoNjQuQXBwSW1hZ2UKSGM4dEVMWlI4RGRrYVhRNFNkd01iZzZtOTRrRkZoTzQvYlFOMW5JUmROMktwSDRmRDUvZFhOMkltaktmcm50U1c3czRxK3FwR3ZGM1E2RnZEWDJMQnc9PQo=",
-      "url": "https://github.com/wmasfoe/homebrew-tap/releases/download/md-editor-v0.28.1/Inkpoint_0.28.1_aarch64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROGtjUXRMaTZzdGpwenVjbEZBSmszQkFSQW9XcjVEVzY5UGRRRkY4UDlHYnJPZ3JVSHZDVU9jMXZVRGdFWWx3dVBmb2hzbXFGcDdwa0dWN0ZvYnUrODlFRDJTc3RWeVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ3OTEzCWZpbGU6SW5rcG9pbnRfMC4yOS4wX2FhcmNoNjQuQXBwSW1hZ2UKMnM4eDZYcnNPWFNKL0VrZFY1YkV2UDlGb004b2JRcGhsdWc0ejVRaFpFZkpEUXZmTFBxWDkyUCsvZ1ovaDlXYU13SFhQZ3Jvc0xOUmc0SERLcVpIRHc9PQo=",
+      "url": "https://github.com/wmasfoe/homebrew-tap/releases/download/md-editor-v0.29.0/Inkpoint_0.29.0_aarch64.AppImage"
     },
     "linux-aarch64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROGtjUXRMaTZzdHMzUVozMS8xZmMxcjdrd28yb29tbURxczhvcU50cW9xbEw3THNXcGNTS0RTV0dNdzRJdm5kTlgwNnNJRExOYUo0V1BLUGhRTTZ6dDBCM09XUVFLUXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzI5ODM5CWZpbGU6SW5rcG9pbnRfMC4yOC4xX2FhcmNoNjQuQXBwSW1hZ2UKSGM4dEVMWlI4RGRrYVhRNFNkd01iZzZtOTRrRkZoTzQvYlFOMW5JUmROMktwSDRmRDUvZFhOMkltaktmcm50U1c3czRxK3FwR3ZGM1E2RnZEWDJMQnc9PQo=",
-      "url": "https://github.com/wmasfoe/homebrew-tap/releases/download/md-editor-v0.28.1/Inkpoint_0.28.1_aarch64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROGtjUXRMaTZzdGpwenVjbEZBSmszQkFSQW9XcjVEVzY5UGRRRkY4UDlHYnJPZ3JVSHZDVU9jMXZVRGdFWWx3dVBmb2hzbXFGcDdwa0dWN0ZvYnUrODlFRDJTc3RWeVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ3OTEzCWZpbGU6SW5rcG9pbnRfMC4yOS4wX2FhcmNoNjQuQXBwSW1hZ2UKMnM4eDZYcnNPWFNKL0VrZFY1YkV2UDlGb004b2JRcGhsdWc0ejVRaFpFZkpEUXZmTFBxWDkyUCsvZ1ovaDlXYU13SFhQZ3Jvc0xOUmc0SERLcVpIRHc9PQo=",
+      "url": "https://github.com/wmasfoe/homebrew-tap/releases/download/md-editor-v0.29.0/Inkpoint_0.29.0_aarch64.AppImage"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROGtjUXRMaTZzdHRwcGExTDV0cERhOGVUUy8xNitnazMwR0t2Rjk2WXRYNE1tOU5LbTd1WlRGbHdYQjFVM2M5Q1lXay93UUQ0ZXYzS2V1MHpwekhUV296bnp6dncwQmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzI5ODk5CWZpbGU6SW5rcG9pbnRfMC4yOC4xX2FtZDY0LmRlYgpYTVFsMVY3WUthMmRsVmN2L1MxYjlwREJlU0JBNWpWSUFFZFNwa01aVnI5NkhUTHBWWEtTVXVVaEpQOVk2UGtmaEc1NkNZMXN2dlNMMVc5VDJHMnFDdz09Cg==",
-      "url": "https://github.com/wmasfoe/homebrew-tap/releases/download/md-editor-v0.28.1/Inkpoint_0.28.1_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROGtjUXRMaTZzdGxyZTRFdjIwUm5YWTIxZ2Z0ZUczRnNNbkI1WHI4NWRpTDhEYnllZG1vZHd0TjVBV1VqY1RjbGd3amg5SGppR1UwYzJlb21VMm9FK0FiMk9KMTcxQmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ4OTE1CWZpbGU6SW5rcG9pbnRfMC4yOS4wX2FtZDY0LmRlYgpUR2c3YTh0czd0MWRWMjRnVVhjekhFU00zVUZvN24yWlFxUjRtWFhLek5kdkVxVm1sTUFSWnh4cnU5NWdmaCtRSFZIQ1J0R1pYdVpIMk1zdzBiL1dCdz09Cg==",
+      "url": "https://github.com/wmasfoe/homebrew-tap/releases/download/md-editor-v0.29.0/Inkpoint_0.29.0_amd64.deb"
     },
     "linux-aarch64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROGtjUXRMaTZzdGpZMVF2MURoNVNpTW5RRkd3Z1dMTFkya2RBVnpTcWFmcmdLeCt3ZVVFSmh6a2ZzVW5nM0EzWGwyT0dyUkp0OGRyakFOdTdXWitLU25RdXEvbHhUZ1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzI5ODM5CWZpbGU6SW5rcG9pbnRfMC4yOC4xX2FybTY0LmRlYgpsSDA4dldCY2NRZ01IdTV6ZzFvM21Ea25LWkk1QkZ1c1BMMXRaV1J3SWJpTkg1V0dIZUNGUm5lZnZVeHhldERKaHZweGZYVlB0VDBBQ1NwdjdiQ2pCQT09Cg==",
-      "url": "https://github.com/wmasfoe/homebrew-tap/releases/download/md-editor-v0.28.1/Inkpoint_0.28.1_arm64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROGtjUXRMaTZzdGhVYWVHcGxrbVAwYUhYQU1Nc2xIVERtWDdXUFBSQnhsSjBsK1hrWkRzL29qQWNoS1RLN3pxWlp0SUVtSGs2YkFSWGtzYmlUdDkwdW10QWlHMmprUWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ3OTEzCWZpbGU6SW5rcG9pbnRfMC4yOS4wX2FybTY0LmRlYgpYaURJd3dnTWRVaXJSWHFMTFhHTll2MU9mNkkyQkpoYkxTaGEwN3pLaVIrUCt3NzkzRHUzM0hXcU8zN3BkajIrdlV3SVVHaUtLaVpPK3RUdzl4NGVEUT09Cg==",
+      "url": "https://github.com/wmasfoe/homebrew-tap/releases/download/md-editor-v0.29.0/Inkpoint_0.29.0_arm64.deb"
     }
   }
 }

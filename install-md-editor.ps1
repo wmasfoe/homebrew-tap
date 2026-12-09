@@ -2,10 +2,10 @@
 $ErrorActionPreference = 'Stop'
 
 $AppName = 'Inkpoint'
-$Version = '0.28.1'
+$Version = '0.29.0'
 
-$WinX64Url = 'https://download.jiaqi.im/inkpoint/desktop/0.28.1/Inkpoint_0.28.1_x64-setup.exe'
-$WinX64Sha256 = 'e2b1f0835a1d2fd1c316391fb08faa8f61d7b9f548e1531bc3068050823fbe3d'
+$WinX64Url = 'https://download.jiaqi.im/inkpoint/desktop/0.29.0/Inkpoint_0.29.0_x64-setup.exe'
+$WinX64Sha256 = 'ece01465a6e220995b0b860f866e7ff4c606c67fc3a198adbb9fb0598aaf6983'
 
 $WinArm64Url = ''
 $WinArm64Sha256 = ''
