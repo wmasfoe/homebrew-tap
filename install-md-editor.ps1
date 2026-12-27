@@ -2,13 +2,13 @@
 $ErrorActionPreference = 'Stop'
 
 $AppName = 'Inkpoint'
-$Version = '0.32.1'
+$Version = '0.32.3'
 
-$WinX64Url = 'https://download.jiaqi.im/inkpoint/desktop/0.32.1/Inkpoint_0.32.1_x64-setup.exe'
-$WinX64Sha256 = '0f69247ad2a6ebe78a95409bbac9be825b3a6ce6673f46e36addee41b9091478'
+$WinX64Url = 'https://download.jiaqi.im/inkpoint/desktop/0.32.3/Inkpoint_0.32.3_x64-setup.exe'
+$WinX64Sha256 = '104a1162c90798a1b7cb79c01e480bcf8a0db3017b52f1e6dd6c58d254472e24'
 
-$WinArm64Url = ''
-$WinArm64Sha256 = ''
+$WinArm64Url = 'https://download.jiaqi.im/inkpoint/desktop/0.32.3/Inkpoint_0.32.3_arm64-setup.exe'
+$WinArm64Sha256 = 'e052c60e28c859f7b99b254f912f407d1d502f3dcc796a2382d3ef24570189c8'
 
 function Log-Info($msg) {
     Write-Host "md-editor install: $msg" -ForegroundColor Cyan
@@ -19,7 +19,47 @@ function Fail-Install($msg) {
     exit 1
 }
 
-$arch = $env:PROCESSOR_ARCHITECTURE
+function Get-NativeArchitecture {
+    # IsWow64Process2 returns the host machine even under x64 or x86 emulation.
+    if (-not ('Inkpoint.NativeArchitecture' -as [type])) {
+        Add-Type -TypeDefinition @'
+using System;
+using System.ComponentModel;
+using System.Runtime.InteropServices;
+
+namespace Inkpoint {
+    public static class NativeArchitecture {
+        [DllImport("kernel32.dll")]
+        private static extern IntPtr GetCurrentProcess();
+
+        [DllImport("kernel32.dll", SetLastError = true)]
+        private static extern bool IsWow64Process2(
+            IntPtr process, out ushort processMachine, out ushort nativeMachine);
+
+        public static ushort GetMachine() {
+            ushort processMachine, nativeMachine;
+            if (!IsWow64Process2(GetCurrentProcess(), out processMachine, out nativeMachine)) {
+                throw new Win32Exception(Marshal.GetLastWin32Error());
+            }
+            return nativeMachine;
+        }
+    }
+}
+'@
+    }
+    switch ([Inkpoint.NativeArchitecture]::GetMachine()) {
+        0x8664 { return 'AMD64' }
+        0xAA64 { return 'ARM64' }
+        default { throw 'Unsupported native Windows architecture. Inkpoint supports x64 and ARM64.' }
+    }
+}
+
+try {
+    $arch = Get-NativeArchitecture
+} catch {
+    Fail-Install "Cannot select a native Windows installer: $($_.Exception.Message)"
+}
+
 $downloadUrl = ''
 $expectedSha = ''
 
@@ -29,17 +69,11 @@ switch ($arch) {
         $expectedSha = $WinX64Sha256
     }
     'ARM64' {
-        if ($WinArm64Url) {
-            $downloadUrl = $WinArm64Url
-            $expectedSha = $WinArm64Sha256
-        } else {
-            # Fallback to x64 on Windows 11 ARM via emulation if ARM64 native package is not provided
-            $downloadUrl = $WinX64Url
-            $expectedSha = $WinX64Sha256
+        if (-not $WinArm64Url) {
+            Fail-Install "Inkpoint $Version has no native Windows ARM64 installer. Choose a release that provides one."
         }
-    }
-    default {
-        Fail-Install "Unsupported processor architecture: $arch"
+        $downloadUrl = $WinArm64Url
+        $expectedSha = $WinArm64Sha256
     }
 }
 
