@@ -2,13 +2,13 @@
 $ErrorActionPreference = 'Stop'
 
 $AppName = 'Inkpoint'
-$Version = '0.32.3'
+$Version = '0.33.0'
 
-$WinX64Url = 'https://download.jiaqi.im/inkpoint/desktop/0.32.3/Inkpoint_0.32.3_x64-setup.exe'
-$WinX64Sha256 = '104a1162c90798a1b7cb79c01e480bcf8a0db3017b52f1e6dd6c58d254472e24'
+$WinX64Url = 'https://download.jiaqi.im/inkpoint/desktop/0.33.0/Inkpoint_0.33.0_x64-setup.exe'
+$WinX64Sha256 = '821531046db8ea3705f3428e40d972360c4cb95236e0930d9aa3aaaa8a13efb2'
 
-$WinArm64Url = 'https://download.jiaqi.im/inkpoint/desktop/0.32.3/Inkpoint_0.32.3_arm64-setup.exe'
-$WinArm64Sha256 = 'e052c60e28c859f7b99b254f912f407d1d502f3dcc796a2382d3ef24570189c8'
+$WinArm64Url = 'https://download.jiaqi.im/inkpoint/desktop/0.33.0/Inkpoint_0.33.0_arm64-setup.exe'
+$WinArm64Sha256 = '5768ff1defdcfc815d799134f32c31d3485ff1ded2a9720eab2e452300562516'
 
 function Log-Info($msg) {
     Write-Host "md-editor install: $msg" -ForegroundColor Cyan
